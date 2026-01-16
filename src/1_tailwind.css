@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --paper: #f6f0e6;
+  --ink: #141414;
+  --ink-soft: #2b2b2b;
+  --accent: #ff6b35;
+  --card: #fff8ec;
+}
+
+@layer utilities {
+  .surface-paper {
+    background: var(--card);
+    color: var(--ink);
+  }
+
+  .surface-ink {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .surface-brand {
+    background: var(--accent);
+    color: #fff;
+  }
+
+  .text-hero {
+    font-size: clamp(2.5rem, 4vw, 3.75rem);
+    line-height: 0.95;
+  }
+
+  .text-micro {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .shadow-glow {
+    box-shadow: 0 20px 50px rgba(255, 107, 53, 0.35);
+  }
+
+  .shadow-hard {
+    box-shadow: 0 12px 0 rgba(20, 20, 20, 0.8);
+  }
+}
